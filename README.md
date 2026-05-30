@@ -21,7 +21,8 @@ Built to rebuild low-level programming muscle in C# after months of over-relying
 
 Physics playground built with [Raylib-cs](https://github.com/ChrisDill/Raylib-cs).
 
-- Circle controlled with `WASD`
+- `A` pushes circle left
+- `D` pushes circle right
 - `Space` to jump
 - Gravity pulls the circle down every frame
 - Bounces off all four walls with restitution
